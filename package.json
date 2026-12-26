@@ -18,7 +18,7 @@
     "format": "biome format --write ."
   },
   "dependencies": {
-    "@cf-wasm/og": "^0.3.7",
+    "@cf-wasm/og": "^0.8.1",
     "@jsquash/webp": "^1.5.0",
     "jpeg-js": "^0.4.4",
     "upng-js": "^2.1.0"
@@ -38,7 +38,13 @@
       "esbuild": "^0.28.1"
     },
     "readdir-glob": {
-      "minimatch": "^11.0.1"
+      "minimatch": "^11.0.10"
+    },
+    "@mapbox/node-pre-gyp": {
+      "tar": "^8.0.2"
+    },
+    "@hedgedoc/html-to-react": {
+      "htmlparser2": "^12.0.0"
     }
   }
 }
